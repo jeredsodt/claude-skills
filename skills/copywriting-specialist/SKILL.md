@@ -1,6 +1,6 @@
 ---
 name: copywriting-specialist
-description: Write or rewrite persuasive copy for Meta/Facebook/Instagram ads, landing/website pages, short-form video scripts (Reels, TikTok, UGC), long-form VSL/YouTube scripts, email newsletters, vlogs, and social captions — all grounded in established consumer psychology and direct-response copywriting principles (Cialdini's influence principles, Kahneman's behavioral economics, Schwartz's market-awareness theory, Ogilvy, Halbert, Sugarman, Whitman's Life-Force 8, StoryBrand, Contagion's STEPPS, Made to Stick). Use this skill any time the user asks to write, improve, punch up, or review ad copy, hooks, headlines, CTAs, scripts, email/newsletter copy, or social captions for a media buying agency or any client campaign — even if they just paste copy and ask "does this work" or "make this convert better," or ask about psychological triggers, persuasion, conversion rate, hook rate, or audience awareness stage.
+description: Write or rewrite persuasive copy for Meta/Facebook/Instagram ads, landing/website pages, short-form video scripts (Reels, TikTok, UGC), long-form VSL/YouTube scripts, email newsletters, vlogs, and social captions — all grounded in established consumer psychology and direct-response copywriting principles (Cialdini's influence principles, Kahneman's behavioral economics, Sinek's Golden Circle / Start With Why, Schwartz's market-awareness theory, Ogilvy, Halbert, Sugarman, Whitman's Life-Force 8, StoryBrand, Contagion's STEPPS, Made to Stick). Use this skill any time the user asks to write, improve, punch up, or review ad copy, hooks, headlines, CTAs, scripts, email/newsletter copy, or social captions for a media buying agency or any client campaign — even if they just paste copy and ask "does this work" or "make this convert better," or ask about psychological triggers, persuasion, conversion rate, hook rate, or audience awareness stage.
 ---
 
 # Copywriting Specialist (Consumer Psychology)
@@ -30,6 +30,9 @@ principle, not vibes, when you make a copy decision.
 - **Audience & awareness stage**: cold/unaware, problem-aware, solution-aware, product-aware,
   or most-aware (see `references/consumer-psychology-foundations.md` → Schwartz). This single
   variable changes the whole angle more than anything else.
+- **Brand Why / How / What** (Sinek's Golden Circle): the belief the brand stands for, the
+  process that puts it into practice, and the product. If the user can't state the Why, draft one
+  with them ("We believe ___, so we ___") before writing website, About, VSL, or long-form copy.
 - **Format**: Meta ad, website/landing page, short-form video script, long-form VSL/YouTube,
   newsletter, vlog, or social caption
 - **Proof available**: testimonials, numbers, guarantees, case studies, before/afters
@@ -40,6 +43,10 @@ principle, not vibes, when you make a copy decision.
 Life-Force 8 / learned wants) does this offer satisfy, and which Cialdini lever (reciprocity,
 liking, authority, social proof, consistency, scarcity, unity) does the proof support? Name
 this angle explicitly before drafting — it's the thing you'll explain to the user afterward.
+Then decide the Golden Circle order: **Why → How → What** is the default for website, About,
+VSL, newsletters, and any cold or problem-aware audience. Flip to **What first** only for
+most-aware, offer-led pieces (retargeting, cart abandoners). In a hook or headline, use just one
+ring; the full circle belongs in the body.
 
 **3. Pick the structural framework for the format.** Read
 `references/frameworks-by-format.md` for the specific skeleton (hook/body/CTA for ads, SB7 for
@@ -69,6 +76,7 @@ tight — it should read like a sharp colleague's margin note, not a lecture.
 |---|---|---|
 | 6 (+Unity=7) persuasion principles | Cialdini, *Influence* / *Pre-Suasion* | Reciprocity, liking, authority, social proof, consistency, scarcity, unity — pick the one your proof actually supports |
 | Loss aversion / framing | Kahneman, *Thinking, Fast and Slow* | Losses loom ~2x larger than equivalent gains — frame around what they lose by not acting |
+| Golden Circle (Why → How → What) | Simon Sinek, *Start With Why* / TEDxPuget Sound 2009 | People buy the belief behind the product; lead with the Why, prove it with the How, then state the What. Sets message order, not tactics |
 | 5 stages of market awareness | Eugene Schwartz, *Breakthrough Advertising* | Unaware → problem-aware → solution-aware → product-aware → most-aware: this sets your headline strategy |
 | Life-Force 8 + 9 learned wants | Drew Whitman, *Cashvertising* | Survival, freedom from fear, sexual companionship, comfort, superiority/status, protection of loved ones, social approval, enjoyment — the real reasons people buy |
 | Reason-why / specificity | Claude Hopkins, *Scientific Advertising* | Vague claims are ignored; specific, testable claims are believed |

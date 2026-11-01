@@ -7,6 +7,9 @@ yes/no gut-check against the draft, not a rewrite pass.
 - [ ] Does the angle match the audience's actual awareness stage (Schwartz)? A product-aware
       pitch to a cold audience, or a story-first open to a most-aware audience, both waste the
       format's limited attention.
+- [ ] Golden Circle (Sinek): for website, About, VSL, and cold-audience copy, does the belief
+      (Why) come before the process (How) and the offer (What)? Does the Why pass the
+      competitor test (a rival couldn't say the same sentence) and avoid being a mere result?
 - [ ] Is there exactly one desired action? If the piece asks for two things (follow *and* buy,
       read *and* comment), pick the one that matters most for this stage of the funnel.
 

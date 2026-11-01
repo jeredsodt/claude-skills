@@ -12,6 +12,23 @@ deviate when a better idea justifies it.
 5. Email newsletters
 6. Organic social captions
 
+## Golden Circle ordering (Sinek) — applies to every format below
+
+Default order is **Why → How → What**: the belief, then the process that proves it, then the
+offer. Awareness stage decides how much of each ring you spend (a most-aware audience gets the
+What first; a cold one needs the Why). The full definition and caveats are in
+`consumer-psychology-foundations.md` §14. Per format:
+
+| Format | Where the Why goes | Where How / What go |
+|---|---|---|
+| Meta ad (cold) | Hook or first line, as a belief or a named problem (one ring only) | How in the mechanism line, What in the offer line |
+| Meta ad (retargeting) | Skip or one clause | Lead with the What and the offer |
+| Short-form video | Verbal hook can be a belief ("Most people get X wrong because...") | How in the body beat, What in the CTA |
+| Long-form / VSL / vlog | Opening 30-60 seconds, then the origin story | How is the mechanism reveal, What is the offer |
+| Website / About | Hero subhead area or the section right under it; About page opens with it | How in the "plan" section, What in the offer and CTA |
+| Newsletter | The story or belief opening the email | How as the lesson, What as the CTA |
+| Social caption | Line 1 when the post is belief-led | What only if there is a CTA |
+
 ---
 
 ## 1. Meta/Facebook/Instagram ad copy

@@ -19,7 +19,8 @@ theory. Where modern neuromarketing claims are softer science, that's noted expl
 11. Donald Miller — StoryBrand (SB7)
 12. Nir Eyal — the Hook Model (habit/retention)
 13. Dan Ariely — predictable irrationality
-14. Synthesis: picking the right lever for the job
+14. Simon Sinek — the Golden Circle (Start With Why)
+15. Synthesis: picking the right lever for the job
 
 ---
 
@@ -208,9 +209,59 @@ odds they return, and loads the next trigger).
   interaction as transactional; brand language that feels like a friend's advice (social norm)
   vs. a salesperson's pitch (market norm) can change receptiveness.
 
-## 14. Synthesis: picking the right lever for the job
+## 14. Simon Sinek — *Start With Why* (2009) and "How Great Leaders Inspire Action" (TEDxPuget Sound, September 2009)
+
+The talk is one of the most-watched in TED history, and the Golden Circle is now standard
+vocabulary in brand strategy. It is a **message-ordering** framework: it decides what a
+brand says first, not which tactic to use.
+
+**Three concentric rings**
+- **Why** — the purpose, cause, or belief the organization exists for. Not "to make a profit"
+  (that is a result, not a reason).
+- **How** — the specific actions, values, or proprietary process that put the Why into practice.
+  This is what differentiates.
+- **What** — the products and services. Every organization can state this clearly.
+
+**Core claim**: most brands communicate outside-in (What → How, and often never reach Why).
+Brands that inspire loyalty communicate inside-out (Why → How → What). In Sinek's phrasing,
+people don't buy what you do, they buy why you do it. His standard illustrations are Apple,
+Martin Luther King Jr. ("I have a dream," not "I have a plan"), and the Wright brothers.
+
+**Supporting ideas**
+- Sinek ties it to Rogers' *Diffusion of Innovations*: belief-led messaging attracts early
+  adopters, who buy on conviction and evangelize, which helps a product cross the roughly
+  15-18% adoption tipping point.
+- He maps the rings onto the brain (neocortex = What, limbic = Why/How, "gut" decisions with
+  no language). Treat that as a **metaphor, not neuroscience**: the limbic/neocortex split is
+  a popular oversimplification. The persuasion value rests on the marketing evidence and on
+  Kahneman's System 1 research, so don't cite the anatomy to a client as fact.
+
+**How it fits the other frameworks**
+- **Kahneman**: a belief speaks to System 1 (fast, emotional). A feature list needs System 2.
+- **Cialdini's Unity**: a shared belief *is* shared identity. The Why is the engine of Unity.
+- **Miller's StoryBrand**: Sinek is brand-centric (the company's Why); Miller is customer-centric
+  (the customer is the hero). Reconcile them by stating the belief in terms of what it means for
+  the customer. The Why explains why the guide is on the hero's side.
+- **Schwartz**: Golden Circle sets the *order* of the brand narrative; awareness stage sets *how
+  much of each ring to spend*. A most-aware buyer already knows the Why, so lead with the What
+  (the offer). A cold or problem-aware buyer needs the belief and the problem first.
+- **Hopkins/Ogilvy**: a Why with no specific How and What behind it is hot air. Every belief
+  needs a concrete mechanism and a proof point.
+
+**Writing a Why**: use the form "We believe ___, so we ___." Two tests before it ships:
+1. **Competitor test** — could a competitor say the same sentence? If yes, it isn't a Why.
+2. **Result test** — is it a result ("to be the #1 agency") rather than a belief? If yes, rewrite.
+
+**Common failures**
+- Slogan Why ("we're passionate about quality") with no belief or stakes behind it.
+- Running all three rings in a 3-second hook or a one-line headline. At that size, pick one.
+- Opening a bottom-funnel offer (cart abandoners, past buyers) with the belief statement.
+
+## 15. Synthesis: picking the right lever for the job
 
 Fast decision order when starting a new piece:
+0. **Brand level, set once**: does the brand have a stated Why/How/What? (Sinek) If it is
+   missing, draft it with the user before writing long-form, About, or website copy.
 1. **What awareness stage is this audience at?** (Schwartz) → sets the whole strategy.
 2. **What real desire from the Life-Force 8 does the offer satisfy?** (Whitman) → sets the
    emotional core.
