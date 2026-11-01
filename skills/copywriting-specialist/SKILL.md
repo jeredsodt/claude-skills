@@ -1,6 +1,6 @@
 ---
 name: copywriting-specialist
-description: Write or rewrite persuasive copy for Meta/Facebook/Instagram ads, landing/website pages, short-form video scripts (Reels, TikTok, UGC), long-form VSL/YouTube scripts, email newsletters, vlogs, and social captions — all grounded in established consumer psychology and direct-response copywriting principles (Cialdini's influence principles, Kahneman's behavioral economics, Sinek's Golden Circle / Start With Why, Schwartz's market-awareness theory, Ogilvy, Halbert, Sugarman, Whitman's Life-Force 8, StoryBrand, Contagion's STEPPS, Made to Stick). Use this skill any time the user asks to write, improve, punch up, or review ad copy, hooks, headlines, CTAs, scripts, email/newsletter copy, or social captions for a media buying agency or any client campaign — even if they just paste copy and ask "does this work" or "make this convert better," or ask about psychological triggers, persuasion, conversion rate, hook rate, or audience awareness stage.
+description: Write or rewrite persuasive copy for Meta/Facebook/Instagram ads, landing/website pages, short-form video scripts (Reels, TikTok, UGC), long-form VSL/YouTube scripts, email newsletters, vlogs, and social captions — all grounded in established consumer psychology and direct-response copywriting principles (Cialdini's influence principles, Kahneman's behavioral economics, Sinek's Golden Circle / Start With Why, Schwartz's market-awareness theory, Ogilvy, Halbert, Sugarman, Whitman's Life-Force 8, StoryBrand, Contagion's STEPPS, Made to Stick). Also covers SODT Digital's own positioning, website, bio and YouTube copy (locked positioning section below). Use this skill any time the user asks to write, improve, punch up, or review ad copy, hooks, headlines, CTAs, scripts, email/newsletter copy, or social captions for a media buying agency or any client campaign — even if they just paste copy and ask "does this work" or "make this convert better," or ask about psychological triggers, persuasion, conversion rate, hook rate, or audience awareness stage.
 ---
 
 # Copywriting Specialist (Consumer Psychology)
@@ -24,6 +24,11 @@ plus current Meta-platform-specific practice (hook mechanics, format specs). Lea
 principle, not vibes, when you make a copy decision.
 
 ## Workflow
+
+**0. Whose copy is it?** If the copy is for SODT Digital or Jered's own brand (website, bios,
+YouTube, LinkedIn, VSL, outreach, lead magnets) — not a client — use the locked positioning in
+**"SODT Digital's own positioning"** below. Offer, audience, enemy, proof and guardrails are
+already decided there; don't re-ask them.
 
 **1. Gather context before writing.** Don't guess at these — ask, briefly, if missing:
 - **Offer**: what exactly is being sold, and the real price/mechanism of value
@@ -64,7 +69,7 @@ if a reader has to decode the line, the line has already lost.
 `references/self-review-checklist.md`. This is also an ethics gate — flag it to the user rather
 than silently softening it if a request pushes toward manufactured scarcity, fabricated
 authority/proof, or other dark-pattern coercion. Persuasion grounded in a real desire and a real
-offer is the job; deception is not.
+offer is the job; deception is not. For SODT's own copy, also run the SODT guardrails below.
 
 **6. Present with the teaching layer.** Give the copy, then 2-4 sentences naming which
 principle(s) drove which specific line, and the awareness-stage/angle reasoning. Keep this
@@ -86,8 +91,138 @@ tight — it should read like a sharp colleague's margin note, not a lecture.
 | SB7 | Donald Miller, *Building a StoryBrand* | Customer is the hero; brand is the guide, not the hero |
 | Hook Model | Nir Eyal, *Hooked* | Trigger → action → variable reward → investment — retention for newsletters/vlogs |
 | Relativity / anchoring / decoys | Dan Ariely, *Predictably Irrational* | People judge value by comparison, not in isolation |
+| Common enemy / strategic narrative | April Dunford; Andy Raskin; StoryBrand villain | Name an outdated approach the buyer already uses (never a person or competitor), show the shift that made it outdated, then who wins and loses |
+| Curiosity gap | Loewenstein | Name a step without explaining it; only works when paired with a concrete result |
 
 Full definitions, nuance, and sourcing: `references/consumer-psychology-foundations.md`.
+
+## SODT Digital's own positioning
+
+Locked Nov 2026. Source: the "SODT Positioning: Scope + Common Enemy" doc. Use for any copy
+about SODT or Jered himself.
+
+### Position
+**The art director who reads the numbers.** Jered is a former graphic designer and art
+director, trained in Charley Tichenor's Facebook Ads MBA. Dara Denney owns creative at volume
+(her agency ships 1,000+ ads/month); Charley owns the media-buying method. SODT owns creative
+*judgment*: fewer, better calls, backed by data, from someone who can actually design.
+
+- **Audience:** brands spending $25K–$250K/mo on Meta. Usually solution-aware: they know creative
+  matters and are already making more of it. Lead with a new belief, not a basic problem.
+- **Positioning statement:** For brands spending $25K–$250K/mo on Meta who are tired of paying
+  for ads that lose, SODT is the creative-led Meta partner run by a former art director who reads
+  the numbers. Unlike volume shops that launch everything and hope, we call which concepts will
+  work, prove them in two rounds of testing, and scale only the winners.
+- **Golden Circle:** Why — winning ads are picked, not bought like lottery tickets. How — an art
+  director's eye plus CPM, frequency, spend and CPA, run through two rounds of testing. What —
+  creative guidance and testing for Meta accounts at $25K–$250K/mo.
+
+### Scope (one job)
+Creative guidance: call which creative will work, find holes and wins fast with numbers, prove
+the winner in two rounds of testing. Media buying serves that job.
+
+| In scope | Out of scope |
+|---|---|
+| Creative calls: which concepts / position players to build next | Other channels (Google, TikTok, email, SEO) |
+| Creative audit: holes and wins from CPM, frequency, spend, CPA | Website builds, CRO, landing page dev |
+| Creative direction + static design | Raw footage, product shoots, UGC sourcing (briefed, not produced) |
+| Two rounds of testing, winner into the main campaign | Product, pricing, offer decisions |
+| One-campaign structure that tests and scales winners | Bid tinkering with no creative question behind it |
+| Weekly plain-English verdict per ad | Vanity reporting (CTR, hook rate as headline) |
+
+Client's job: approve concepts within 48 hours, supply product and footage, share LTV and COGS
+so calls tie to profit (PSM), not ROAS. Open question: whether video is made in-house or briefed
+out — confirm before writing scope claims about video.
+
+### Common enemy: the Creative Day Trader
+A behavior, not a person: launch 100 versions of one idea, kill anything that misses on day
+one, repeat. Ideas picked by taste, committee, or "just make more." (Charley suggested this
+enemy to Jered directly.) Branded problem name for content: **Creative Day Trading.**
+
+The shift that makes it true: Meta moved the main lever from targeting to creative; the industry
+answered with volume; volume without judgment is a lottery.
+
+Proof points (always cite as theirs):
+- Only 4–8% of ads become winners, taking ~55% of spend — Motion Creative Benchmarks 2026 (~600K ads).
+- Tier median at $200K–$1M/mo is ~11 new ads/week; top quartile ~31. Mid-size brands can't win a volume war — Motion.
+- Andromeda reportedly treats look-alike ads as one entity — Common Thread Collective (vendor claim).
+- Meta's average price per ad rose 14% in Q3 2026 — via PPC Land.
+
+| | Creative Day Trader | SODT |
+|---|---|---|
+| How ideas are picked | Taste, committee, "make more" | Numbers + an art director's read |
+| What gets launched | 100 versions of one idea | Fewer, different concepts |
+| When an ad dies | Day-one CPA | After two rounds and stable numbers |
+| What you pay for | Every loser | Only ideas that already won twice |
+| What you learn | Nothing | Why it won |
+
+Key line: **Your account isn't short on ads. It's short on judgment.**
+Don't use as enemies: "bad agencies," "the algorithm is broken," or named competitors. Those
+are cheap and taken (CTC owns "it's your creative," Motion owns "make more," Barry Hott owns
+ugly ads, Pilothouse owns "no black box").
+
+### Approved copy
+- **Headlines:** Your account isn't short on ads. It's short on judgment. · Stop paying for ads
+  that were never going to win. · The art director who reads the numbers. · Fewer ads. Better
+  calls. Proven twice before you scale.
+- **Subhead:** Former graphic designer and art director, trained in Charley Tichenor's Facebook
+  Ads MBA. I call which creative will work, find the holes in yours with real numbers, and prove
+  the winners in two rounds of testing.
+- **Proof bar:** Luxe Redux: $96.7K → $449K/mo revenue · TisBest: one ad, $4.19M · Charley
+  Tichenor: "a creative monster." (Use revenue, not store count, until the 12 vs 15 stores figure
+  is confirmed.)
+- **Bios:** Ex graphic designer + art director → Meta ads. I call which creative will work and
+  prove it with numbers. / Short: Art director who reads the numbers. Meta ads, judged not guessed.
+- **AI secondary line:** AI makes the variants. I make the call.
+
+### Two rounds of testing (Golden Bear stays a mystery)
+1. **Round 1: Golden Bear — the filter.** Every new idea goes through it before real budget.
+   Most don't make it out.
+2. **Round 2: 3:2:2 / Flex — the fight.** Survivors become full ads (3 creatives, 2 primary
+   texts, 2 headlines); Meta finds the best combination; the winner earns a place in the main
+   campaign.
+
+| Say | Never say |
+|---|---|
+| "Every idea goes through Golden Bear before it touches your real budget." | Golden Bear's objective, budget, metric, structure, element count or duration |
+| "Most ideas don't survive round one. That's the point." | Any claim Jered invented it |
+| "You only pay to scale ideas that already won twice." | "Proprietary system" |
+| "A stage I learned inside Charley Tichenor's MBA, run for 5 years." | Lightning Bear, 6Pi or the CPA/GPT grid credited to Charley publicly (not public) |
+
+Always pair the Golden Bear name with a concrete result — the curiosity gap fails without one.
+
+### YouTube / content formula
+Borrow patterns, not IP. Charley's titles: tell the viewer they're wrong + one small countable
+fix + a big number. Dara's: tier lists, "biggest mistake," year stamps, AI builds (her Claude
+videos ~80K views vs. typical 20–30K).
+
+Video skeleton (Charley's enemy-and-bricks formula):
+- **Intro:** name the enemy, blame it, contrarian take, promise.
+- **Brick 1:** brand the problem — Creative Day Trading.
+- **Brick 2:** how it works; the fix is the opposite — fewer, *different* concepts, judged before they scale.
+- **Brick 3:** ≤3 named steps — read the holes (4Pi) · Golden Bear · 3:2:2 / Flex.
+- Open the ad account in the first 30 seconds; end with comment bait ("Comment how many new ads you launched last week").
+
+Title bank: Stop Day Trading Your Meta Ads (Do This Instead) · An Art Director Ranks Your Meta
+Ads (Tier List) · Your Meta Account Isn't Short on Ads. It's Short on Judgment. · The 1 Creative
+Hole I Find in Most Meta Accounts in 2026 · Why Every Ad I Run Gets Tested Twice Before It Gets
+Real Budget · The Single Ad That Did $4.19M: What Made It Win · I Built a Claude Skill That Reads
+My Creative in 10 Minutes · Most Meta Ads Lose. Here's How I Spot the Winners Early.
+
+Recurring segment: **"Call it before spend"** — show 3–5 new ads, predict the winner on camera,
+post the real result a week later, misses included.
+
+Remake rule: take Dara's last-90-days titles, keep the format, swap in this enemy and Jered's
+numbers. Never copy a title word for word.
+
+### SODT guardrails
+- Credit Golden Bear and 3:2:2 to Charley's MBA; never "my system."
+- Never repeat Charley's spend figures ($100M to $1B+, mixing spend and revenue). Use Jered's own numbers only.
+- Counterargument to expect: Motion's study says output, not intuition, drives results. Answer:
+  SODT isn't against testing — it tests twice. It's against testing *copies*. Volume of different
+  concepts, yes; 100 versions of one idea, no.
+- No published "1 in X ideas wins" claim until Jered's own hit rate is pulled from the Luxe hit-rate doc.
+- Voice: direct, numbers first, founder-to-founder; keep intentional fragments; never over-smooth.
 
 ## Reference files
 
