@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Get Out of the Meta Black Hole | SODT Digital</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --blue:#668EA3;--blue-700:#527282;--blue-900:#3D5562;--blue-050:#E1E8ED;
+    --black:#000000;--gray:#333333;--gray-500:#666666;--line:#CCCCCC;--paper:#FFFFFF;--f5:#F5F5F5;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'DM Sans',system-ui,sans-serif;color:var(--gray);background:var(--paper);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  h1,h2,h3,.bebas,.eyebrow,.btn,nav a{font-family:'Bebas Neue',sans-serif;text-transform:uppercase;font-weight:400}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+  .eyebrow{font-size:15px;letter-spacing:2px;color:var(--blue);margin-bottom:14px}
+  .eyebrow.on-dark{color:#C2D2DA}
+
+  header.site{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);z-index:50}
+  .site .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+  .lockup{display:flex;align-items:center;gap:12px;font-family:'Bebas Neue';font-size:26px;letter-spacing:1px;color:var(--black)}
+  .lockup .s{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;background:var(--black);color:#fff;font-size:22px}
+  .lockup .word span:first-child{opacity:.55}
+  .lockup .rule{width:1px;height:26px;background:var(--line)}
+  .nav-cta{font-family:'Bebas Neue';text-transform:uppercase;letter-spacing:2px;font-size:15px;border:2px solid var(--blue);color:var(--blue);padding:9px 18px;text-decoration:none;transition:.15s}
+  .nav-cta:hover{background:var(--blue);color:#fff}
+
+  .hero{padding:64px 0 40px;text-align:center}
+  .ribbon{width:52px;height:78px;margin:0 auto 22px;background:var(--blue);position:relative;display:flex;align-items:center;justify-content:center}
+  .ribbon::after{content:"";position:absolute;bottom:-1px;left:0;width:0;height:0;border-left:26px solid var(--blue);border-right:26px solid var(--blue);border-bottom:16px solid var(--paper)}
+  .ribbon span{font-family:'Bebas Neue';color:#fff;font-size:30px;letter-spacing:1px;z-index:2}
+  .hero h1{color:var(--black);font-size:64px;line-height:.98;letter-spacing:1px;max-width:900px;margin:0 auto 18px}
+  .hero p.sub{font-size:20px;max-width:620px;margin:0 auto 30px}
+  .btn{display:inline-block;font-size:16px;letter-spacing:2px;text-decoration:none;padding:15px 34px;border:2px solid var(--blue);background:var(--blue);color:#fff;transition:.15s}
+  .btn:hover{background:var(--blue-700);border-color:var(--blue-700)}
+  .microtrust{font-size:14px;color:var(--gray-500);margin-top:14px}
+
+  .video-wrap{max-width:920px;margin:34px auto 0}
+  .video{position:relative;width:100%;aspect-ratio:16/9;background:var(--blue-900);border:1px solid var(--line);overflow:hidden;display:flex;align-items:center;justify-content:center;cursor:pointer}
+  .video .play{width:86px;height:86px;border-radius:50%;background:rgba(255,255,255,.95);display:flex;align-items:center;justify-content:center;transition:.2s}
+  .video:hover .play{transform:scale(1.06)}
+  .video .play::after{content:"";margin-left:6px;border-left:26px solid var(--blue);border-top:16px solid transparent;border-bottom:16px solid transparent}
+  .video .vlabel{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#fff;font-family:'Bebas Neue';letter-spacing:2px;font-size:16px;opacity:.9}
+
+  .band{background:var(--blue);padding:34px 0;text-align:center}
+  .band h2{color:#fff;font-size:44px;letter-spacing:1px;line-height:1}
+  .band.dark{background:var(--blue-900)}
+
+  section.blk{padding:72px 0}
+  section.blk.tight{padding:52px 0}
+  .f5{background:var(--f5)}
+  h2.sec{color:var(--black);font-size:44px;letter-spacing:1px;text-align:center;line-height:1;margin-bottom:12px}
+  .sec-lead{max-width:700px;margin:0 auto 40px;text-align:center}
+
+  .pain{max-width:760px;margin:0 auto;display:grid;gap:16px}
+  .pain .row{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-left:4px solid var(--blue);padding:18px 20px}
+  .pain .row b{color:var(--black)}
+  .pain .q{font-family:'Bebas Neue';font-size:24px;color:var(--blue);line-height:1;flex:0 0 auto;width:26px}
+
+  .callout{max-width:820px;margin:0 auto;text-align:center;background:var(--blue-900);color:#fff;padding:48px 32px}
+  .callout .big{font-family:'Bebas Neue';font-size:52px;letter-spacing:1px;line-height:1;margin-bottom:14px}
+  .callout p{color:#E1E8ED;max-width:640px;margin:0 auto}
+
+  /* figures */
+  figure.diagram{max-width:960px;margin:0 auto}
+  figure.diagram img{width:100%;height:auto;display:block;border:1px solid var(--line);background:#fff}
+  figure.diagram figcaption{font-size:14px;color:var(--gray-500);text-align:center;margin-top:12px}
+  .fig-narrow{max-width:360px}
+
+  /* perf5 pillars */
+  .perf5{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;max-width:1000px;margin:0 auto}
+  .perf5 .p{background:#fff;border:1px solid var(--line);border-top:3px solid var(--blue);padding:18px 12px;text-align:center}
+  .perf5 .p .n{font-family:'Bebas Neue';color:var(--blue);font-size:22px}
+  .perf5 .p .t{font-family:'Bebas Neue';text-transform:uppercase;letter-spacing:.5px;color:var(--black);font-size:16px;line-height:1.05;margin-top:6px}
+  .perf5 .p .d{font-size:12.5px;color:var(--gray-500);margin-top:8px;line-height:1.4}
+
+  .steps-long{max-width:820px;margin:36px auto 0;display:grid;gap:16px}
+  .steps-long .s{display:flex;gap:16px;align-items:flex-start}
+  .steps-long .s .num{font-family:'Bebas Neue';font-size:28px;color:var(--blue);line-height:1;flex:0 0 auto;width:40px}
+  .steps-long .s .body b{color:var(--black);font-family:'Bebas Neue';letter-spacing:.5px;font-size:19px;text-transform:uppercase;display:block;margin-bottom:2px}
+
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center;max-width:1000px;margin:44px auto 0}
+  .split .txt b{color:var(--black);font-family:'Bebas Neue';letter-spacing:.5px;font-size:22px;text-transform:uppercase;display:block;margin-bottom:8px}
+
+  .proof-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:960px;margin:0 auto}
+  .proof-card{background:#fff;border:1px solid var(--line);padding:30px 24px;text-align:center}
+  .proof-card .stat{font-family:'Bebas Neue';font-size:52px;color:var(--blue);line-height:.95}
+  .proof-card .cap{font-family:'Bebas Neue';text-transform:uppercase;letter-spacing:1px;color:var(--black);font-size:17px;margin:8px 0 6px}
+  .proof-card .desc{font-size:15px;color:var(--gray-500)}
+  .lineage{max-width:820px;margin:40px auto 0;text-align:center}
+  .lineage b{color:var(--black)}
+
+  .benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;max-width:1000px;margin:0 auto}
+  .benefit{text-align:center}
+  .benefit .ic{width:44px;height:64px;margin:0 auto 16px;background:var(--blue);position:relative}
+  .benefit .ic::after{content:"";position:absolute;bottom:-1px;left:0;border-left:22px solid var(--blue);border-right:22px solid var(--blue);border-bottom:13px solid var(--f5)}
+  .benefit h3{font-size:26px;color:var(--black);letter-spacing:.5px;margin-bottom:8px}
+
+  .faq{max-width:820px;margin:0 auto}
+  .faq details{border:1px solid var(--line);border-left:4px solid var(--blue);margin-bottom:12px;background:#fff}
+  .faq summary{font-family:'Bebas Neue';text-transform:uppercase;letter-spacing:.5px;font-size:21px;color:var(--black);padding:18px 22px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";color:var(--blue);font-size:26px;line-height:1}
+  .faq details[open] summary::after{content:"\2013"}
+  .faq .a{padding:0 22px 20px}
+
+  .offer{max-width:760px;margin:0 auto;background:#fff;border:1px solid var(--line)}
+  .offer ul{list-style:none}
+  .offer li{display:flex;gap:14px;align-items:flex-start;padding:16px 28px;border-bottom:1px solid var(--f5)}
+  .offer li:last-child{border-bottom:none}
+  .offer li .ck{color:var(--blue);font-family:'Bebas Neue';font-size:22px;line-height:1;flex:0 0 auto}
+  .offer li b{color:var(--black)}
+  .price{max-width:760px;margin:28px auto 0;text-align:center}
+  .price .pf{font-family:'Bebas Neue';font-size:40px;color:var(--black);letter-spacing:1px;line-height:1}
+  .price .pn{color:var(--gray-500);margin-top:6px}
+
+  .close{background:var(--blue-900);color:#fff;text-align:center;padding:74px 0}
+  .close h2{color:#fff;font-size:52px;letter-spacing:1px;line-height:1;margin-bottom:14px}
+  .close p{color:#E1E8ED;max-width:600px;margin:0 auto 28px}
+  .close .btn{background:#fff;border-color:#fff;color:var(--blue-900)}
+  .close .btn:hover{background:var(--blue-050);border-color:var(--blue-050)}
+
+  footer.site{background:var(--black);color:#fff;padding:44px 0}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center}
+  footer .lockup .s{background:#fff;color:#000}
+  footer .lockup .word span{color:#fff;opacity:1}
+  footer .lockup{color:#fff}
+  footer .contact{font-size:15px;color:#CCC;text-align:right;line-height:1.9}
+  footer .contact a{color:#fff;text-decoration:none}
+
+  @media(max-width:900px){
+    .proof-grid,.benefits{grid-template-columns:1fr;gap:20px}
+    .perf5{grid-template-columns:repeat(2,1fr)}
+    .split{grid-template-columns:1fr;gap:20px}
+  }
+  @media(max-width:767px){
+    body{font-size:16px}
+    .hero{padding:44px 0 28px}.hero h1{font-size:40px}.hero p.sub{font-size:18px}
+    h2.sec,.band h2{font-size:30px}.callout .big,.close h2{font-size:38px}
+    .nav-cta{display:none}
+    footer .wrap{flex-direction:column;text-align:center}footer .contact{text-align:center}
+  }
+</style>
+</head>
+<body>
+
+<header class="site"><div class="wrap">
+  <div class="lockup"><span class="s">S</span><span class="rule"></span><span class="word"><span>SODT</span><span>DIGITAL</span></span></div>
+  <a class="nav-cta" href="#book">Book Your Intro Call</a>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div class="ribbon"><span>SD</span></div>
+  <div class="eyebrow">Meta Acquisition, Made Simple</div>
+  <h1>You're Not Bad At Meta. Your Account Has No Logic.</h1>
+  <p class="sub">Forty-five ads. Zero clarity. It feels like a black hole. It isn't &mdash; it's a fixable structure problem. Watch how the fix works.</p>
+  <a class="btn" href="#book">Book Your Intro Call</a>
+  <div class="microtrust">Built on the methodology Facebook's own engineers helped design.</div>
+  <div class="video-wrap">
+    <!-- VIDEO SLOT: replace inner content with your Wistia / YouTube / Vimeo embed iframe -->
+    <div class="video"><div class="play"></div><div class="vlabel">Watch &mdash; 10 min &middot; Get out of the black hole</div></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap"><h2>A Duplicatable System &mdash; Not One Guy Guessing</h2></div></section>
+
+<section class="blk"><div class="wrap">
+  <h2 class="sec">The Black Hole Is Real. Here's What Causes It.</h2>
+  <p class="sec-lead">Facebook is a force multiplier of whatever breaks first in your funnel. Whatever your weakness is &mdash; that's what it exploits, fast, with your money. Sound like any of these?</p>
+  <div class="pain">
+    <div class="row"><div class="q">1</div><div>"The ROAS is objectively not great &mdash; but I don't even know if it's the <b>right setup or strategy.</b>"</div></div>
+    <div class="row"><div class="q">2</div><div>"I'm looking at <b>45 new sets of copy every month.</b> I can't draw a single conclusion."</div></div>
+    <div class="row"><div class="q">3</div><div>"It's a <b>different language.</b> I can learn anything else in my business fast &mdash; this won't click."</div></div>
+    <div class="row"><div class="q">4</div><div>"I have access to Meta, but <b>what am I supposed to do with it?</b> I just see numbers."</div></div>
+    <div class="row"><div class="q">5</div><div>"I have this growing feeling I'm just <b>burning money.</b>"</div></div>
+  </div>
+</div></section>
+
+<section class="blk tight f5"><div class="wrap">
+  <div class="callout">
+    <div class="eyebrow on-dark">The One Idea That Makes It Click</div>
+    <div class="big">Facebook Is TV.</div>
+    <p>Keep people on the platform and Facebook charges you less. Chase them off and you're a detriment &mdash; you pay a premium. So your creative isn't part of the strategy. Your creative <em>is</em> the audience. Once you see that, everything downstream gets simple.</p>
+  </div>
+</div></section>
+
+<section class="blk"><div class="wrap">
+  <h2 class="sec">Why Your CPA Climbs When You Scale</h2>
+  <p class="sec-lead">This is the fear that freezes founders. It's not random &mdash; it's the auction. Meta wins impressions on <em>Bid &times; Estimated Action Rate + Ad Quality.</em> Raise budget and the system has to reach lower-probability people, so your effective bid climbs. The fix isn't spending blind &mdash; it's better creative (raises action rate) and gated scaling (protects CPA).</p>
+  <figure class="diagram"><img src="__AUCTION__" alt="Meta ad auction: why higher budget equals higher CPA">
+    <figcaption>Meta's auction, in plain English &mdash; and why we scale through a performance gate, not by guesswork.</figcaption></figure>
+</div></section>
+
+<section class="blk tight f5"><div class="wrap">
+  <h2 class="sec">The Foundation: Meta's Own Performance 5</h2>
+  <p class="sec-lead">None of this is opinion. Meta publishes five best practices for getting results out of their system. Most accounts violate them. The whole engagement is executing these correctly &mdash; then going further.</p>
+  <div class="perf5">
+    <div class="p"><div class="n">1</div><div class="t">Account Simplification</div><div class="d">Fewer ad sets, out of the learning phase faster.</div></div>
+    <div class="p"><div class="n">2</div><div class="t">Automation</div><div class="d">Lean into the 75% of automations that work.</div></div>
+    <div class="p"><div class="n">3</div><div class="t">Creative Diversification</div><div class="d">Right message to different buyers.</div></div>
+    <div class="p"><div class="n">4</div><div class="t">Data Quality</div><div class="d">Pixel + Conversions API, tracking that holds.</div></div>
+    <div class="p"><div class="n">5</div><div class="t">Results Validation</div><div class="d">Conversion lift tests to prove real impact.</div></div>
+  </div>
+</div></section>
+
+<section class="blk"><div class="wrap">
+  <h2 class="sec">The Methodology</h2>
+  <p class="sec-lead">Every step is named. Every step has a job. Proven from $10/day to $1M/month across lead gen, SaaS, DTC and e-commerce &mdash; because it's built on how the platform actually works.</p>
+  <figure class="diagram"><img src="__METHOD__" alt="Meta ads testing methodology: ideate, 5:5:5 Golden Bear, DCT, winners to proving ground">
+    <figcaption>The loop: idea &rarr; 5:5:5 Golden Bear &rarr; 3:2:2 DCT &rarr; winners to the proving ground &rarr; refine and repeat.</figcaption></figure>
+
+  <div class="steps-long">
+    <div class="s"><div class="num">1</div><div class="body"><b>Simplify the account</b>One CBO campaign. You hand Facebook one budget across your winners and let the machine allocate. Guessing which ad set deserves more money week over week is a losing game.</div></div>
+    <div class="s"><div class="num">2</div><div class="body"><b>Build creative like a team</b>A goalie, a scorer, midfield, defenders. Customer reviews, UGC, us-vs-them, features and benefits, product shots. Six goalies loses. Cover every position.</div></div>
+    <div class="s"><div class="num">3</div><div class="body"><b>Test in order</b>5:5:5 &mdash; five visuals, five headlines, five texts on one concept &mdash; feeds a Golden Bear test that tells us what wins before we spend big.</div></div>
+    <div class="s"><div class="num">4</div><div class="body"><b>Let the AI lift</b>Winners feed a DCT. Twelve variations &mdash; three visuals, two texts, two headlines &mdash; and Facebook's AI combines them into one winning ad.</div></div>
+    <div class="s"><div class="num">5</div><div class="body"><b>The Shark Tank</b>The winning post ID only survives if it beats ads that already won. Prove it before you scale it.</div></div>
+    <div class="s"><div class="num">6</div><div class="body"><b>Pacing</b>Two ads always waiting in the wings. Decisions never stall on a 7&ndash;14 day window &mdash; the account keeps moving.</div></div>
+    <div class="s"><div class="num">7</div><div class="body"><b>Rules + Performance Gate Scaling</b>Automated rules pause drift; budget scales 5% Mon/Wed/Fri only while CPA holds. Everything rolls into one dashboard &mdash; Facebook, Google, email, bank &mdash; blended CPA against real revenue.</div></div>
+  </div>
+
+  <div class="split">
+    <div class="txt"><b>One Campaign. One Budget.</b>One CBO campaign holds your controlled ad set of proven winners plus your DCT test sets. Facebook spends where it performs. Winners graduate up; the loser slot refills. That's the whole structure &mdash; no 30-ad-set maze.</div>
+    <figure class="diagram"><img src="__CBO__" alt="One campaign CBO structure with controlled ad set and DCT test sets"></figure>
+  </div>
+
+  <div class="split">
+    <figure class="diagram fig-narrow"><img src="__DCT__" alt="Live 3-2-2 dynamic creative test setup in Meta"></figure>
+    <div class="txt"><b>The 3-2-2, Live.</b>Three creatives, two primary texts, two headlines &mdash; "Optimize creative for each person" on. Twelve combinations, and Facebook's AI matches the right one to the right person. You stop guessing which combo wins. The platform proves it.</div>
+  </div>
+</div></section>
+
+<section class="band dark"><div class="wrap"><h2>Where This Comes From</h2></div></section>
+
+<section class="blk"><div class="wrap">
+  <div class="proof-grid">
+    <div class="proof-card"><div class="stat">6 &rarr; 16</div><div class="cap">Locations</div><div class="desc">A bridal retailer, three years in. Tripled growth, lead cost dropped to almost nothing.</div></div>
+    <div class="proof-card"><div class="stat">604x</div><div class="cap">On One Ad</div><div class="desc">TisBest &mdash; a single creative returning 604x.</div></div>
+    <div class="proof-card"><div class="stat">18 mo</div><div class="cap">Viral &middot; Acquired</div><div class="desc">Flated &mdash; their first ad ever went viral and ran as a top performer for a year and a half.</div></div>
+  </div>
+  <p class="lineage">The methodology comes from <b>Charley Tichenor</b> &mdash; one of the top five spenders on Facebook, brought in to help build the platform with its own engineers. His program's buyers spend millions a month on Meta and feed each other real data. <b>Alex Hormozi's own media buyer runs this same methodology.</b> You're never getting one person guessing &mdash; you're getting a system pressure-tested by millions in spend.</p>
+</div></section>
+
+<section class="blk tight f5"><div class="wrap">
+  <div class="benefits">
+    <div class="benefit"><div class="ic"></div><h3>Predictable</h3><p>Every step has a job, so results stop being a monthly guess.</p></div>
+    <div class="benefit"><div class="ic"></div><h3>Duplicatable</h3><p>A proven flow from $10/day to $1M/month &mdash; you skip years of testing.</p></div>
+    <div class="benefit"><div class="ic"></div><h3>Simple To Run</h3><p>The system and automated rules run the account. You review numbers and approve creative.</p></div>
+  </div>
+</div></section>
+
+<section class="blk"><div class="wrap">
+  <h2 class="sec">What You're Already Thinking</h2>
+  <div class="faq">
+    <details open><summary>I don't understand Meta well enough to manage this</summary><div class="a">You don't have to. That's the job. The system runs the account and the dashboard shows you the truth. You review the numbers and approve creative &mdash; that's it.</div></details>
+    <details><summary>Why does my CPA go up when I raise budget?</summary><div class="a">The auction. A higher budget forces Meta to reach lower-probability people, so your effective bid climbs. We counter it with stronger creative (higher action rate) and Performance Gate Scaling &mdash; budget only rises while CPA holds.</div></details>
+    <details><summary>Will I actually get visibility, or just access I can't read?</summary><div class="a">You get the exact dashboard from the video. Minimum. Blended CPA across every channel, tied to your bank, plus automated email alerts so you learn what each one means over time.</div></details>
+    <details><summary>What about retargeting?</summary><div class="a">Retargeting inside Facebook is wasteful when you have email &mdash; you pay to re-reach a competitor's customer. We use email to force-multiply people already in your funnel, and dynamic product / catalog ads for the people the pixel proves are in-market.</div></details>
+    <details><summary>Is my creative the problem?</summary><div class="a">Probably part of it &mdash; and it's fixable. Your creative is your audience. We build the full lineup and give you the direction, the examples, the concepts. No more fumbling for what to make next.</div></details>
+    <details><summary>How do you charge?</summary><div class="a">A flat fee. No percentages &mdash; I'm not incentivized to just spend more of your money. Minimum is $3,000/month.</div></details>
+  </div>
+</div></section>
+
+<section class="blk tight f5"><div class="wrap">
+  <h2 class="sec">What Working Together Looks Like</h2>
+  <p class="sec-lead">Not "Meta ads management." A system.</p>
+  <div class="offer"><ul>
+    <li><span class="ck">&check;</span><div>Your account, simplified to <b>one clean CBO campaign</b></div></li>
+    <li><span class="ck">&check;</span><div><b>Creative by Concepts</b> &mdash; the full lineup, built and directed</div></li>
+    <li><span class="ck">&check;</span><div>The testing engine: <b>5:5:5 &rarr; Golden Bear &rarr; DCT &rarr; Shark Tank</b></div></li>
+    <li><span class="ck">&check;</span><div><b>Pacing</b> so you never stall waiting on the next ad</div></li>
+    <li><span class="ck">&check;</span><div><b>Automated rules and Performance Gate Scaling</b> running the account</div></li>
+    <li><span class="ck">&check;</span><div>Your <b>nomenclature doc and testing roadmap</b> &mdash; always know what's happening and why</div></li>
+    <li><span class="ck">&check;</span><div>The <b>dashboard</b> &mdash; one source of truth across every channel</div></li>
+  </ul></div>
+  <div class="price"><div class="pf">Flat Fee &middot; No Percentages &middot; $3K/mo Minimum</div><div class="pn">Price is only a question when the return isn't obvious. Here, it's obvious.</div></div>
+</div></section>
+
+<section class="close" id="book"><div class="wrap">
+  <div class="eyebrow on-dark">The Poor Man's Charley</div>
+  <h2>Let's Get You Out Of The Black Hole</h2>
+  <p>Book an intro call. We'll look at your account together and I'll show you exactly where to start. Whether or not you work with me, you'll leave knowing what's wrong and what right looks like.</p>
+  <a class="btn" href="#" onclick="return false;">Book Your Intro Call</a>
+</div></section>
+
+<footer class="site"><div class="wrap">
+  <div class="lockup"><span class="s">S</span><span class="rule" style="background:#444"></span><span class="word"><span>SODT</span><span>DIGITAL</span></span></div>
+  <div class="contact"><a href="tel:18056640111">1 (805) 664-0111</a><br><a href="mailto:info@sodtdigital.com">info@sodtdigital.com</a><br>sodtdigital.com</div>
+</div></footer>
+
+</body></html>
