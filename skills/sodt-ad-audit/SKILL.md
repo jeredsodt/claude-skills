@@ -169,7 +169,7 @@ Deliver the workbook file, plus a short summary naming: the validated spend tota
 
 ## Commercial facts (for prep, not for the workbook)
 
-$1,000 flat, paid in advance, **credited against month 2** of any retainer. Day rate for implementation, scoped after account review; typical 3–5 days, never quote fewer than 2. Retainer is a flat fee, never a percentage of ad spend. Never price the audit above one day of the client's ad spend. Workbook goes to the client 10–15 minutes before the call, never earlier.
+$700 flat, paid in advance, **credited against month 2** of any retainer. Day rate for implementation, scoped after account review; typical 3–5 days, never quote fewer than 2. Retainer is a flat fee, never a percentage of ad spend. Never price the audit above one day of the client's ad spend. Workbook goes to the client 10–15 minutes before the call, never earlier.
 
 ## Guardrails
 

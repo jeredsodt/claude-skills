@@ -32,15 +32,15 @@ SODT runs **two** public entry points. They are parallel, not nested. Identify w
 | Entry point | Offer | Primary CTA | Runtime |
 |---|---|---|---|
 | **Intro call** (default) | Retainer — flat fee, $3K/mo minimum | *Book Your Intro Call* / *Book a Strategy Call* | 9–11 min |
-| **Ad Audit** | Paid 90-day diagnostic — $1,000 flat, credited to month 2 | *Book Your Ad Audit* — price stated on the button | 6–8 min |
+| **Ad Audit** | Paid 90-day diagnostic — $700 flat, credited to month 2 | *Book Your Ad Audit* — price stated on the button | 6–8 min |
 
 Rules:
 
 - **Free audits remain absolutely prohibited** — in any script, page, or funnel copy, for either entry point. This guardrail never moves.
 - **Paid-diagnostic CTAs are permitted on the Ad Audit page only.** The intro-call page keeps its own CTA and carries no audit language.
 - The Ad Audit has its own spine: the four-business-objective sort is the reframe, the audit process is the mechanism, and de-risking ("you keep the work either way") carries more weight than value-stacking. Do not reuse the "Facebook is TV" reframe there — that one sells the retainer.
-- The shorter Ad Audit runtime is deliberate. A $1,000 reversible ask needs less convincing, and padding a diagnostic cheapens it.
-- Stated prices are not "raw numbers" — $1,000 and $3K/mo belong on the page. The public-numbers rule governs *results*, not prices.
+- The shorter Ad Audit runtime is deliberate. A $700 reversible ask needs less convincing, and padding a diagnostic cheapens it.
+- Stated prices are not "raw numbers" — $700 and $3K/mo belong on the page. The public-numbers rule governs *results*, not prices.
 - Never let either page imply the other does not exist.
 
 ---
