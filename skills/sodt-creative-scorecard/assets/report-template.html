@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Creative Concept Scorecard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --blue: #668EA3; --blue-700: #527282; --blue-900: #3D5562; --blue-100: #C2D2DA; --blue-050: #E1E8ED;
+  --ink: #000000; --ink-2: #333333; --muted: #666666; --line: #CCCCCC; --wash: #F5F5F5; --white: #FFFFFF;
+  --good: #2F6B4F; --bad: #A3412F; --warn: #8A6A1F;
+  --display: 'Bebas Neue', Impact, 'Arial Narrow', sans-serif;
+  --body: 'Open Sans', -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--white); color: var(--ink); font-family: var(--body); font-size: 16px; line-height: 1.55; }
+.wrap { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
+h1, h2, .display { font-family: var(--display); font-weight: 400; letter-spacing: .02em; line-height: 1.05; margin: 0; }
+h3 { font-size: 18px; font-weight: 700; margin: 0 0 4px; }
+p { margin: 0; }
+.num { font-variant-numeric: tabular-nums; font-weight: 700; }
+
+header.hero { padding: 40px 0 28px; border-bottom: 1px solid var(--line); }
+.brand { display: flex; align-items: center; gap: 10px; margin-bottom: 28px; }
+.brand-mark { width: 30px; height: 30px; background: var(--blue); clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 72%, 0 100%); }
+.brand-name { font-family: var(--display); font-size: 24px; letter-spacing: .06em; }
+.eyebrow { font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--blue-700); }
+.hero h1 { font-size: clamp(44px, 7vw, 76px); margin: 6px 0 4px; }
+.hero .who { font-size: 18px; color: var(--ink-2); }
+.headline { font-size: clamp(20px, 2.4vw, 26px); font-weight: 600; margin-top: 22px; max-width: 32em; line-height: 1.35; }
+.takeaway { margin-top: 12px; max-width: 46em; color: var(--ink-2); }
+
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; margin: 28px 0 8px; }
+.tile { border: 1px solid var(--line); border-top: 4px solid var(--blue); padding: 14px 16px; background: var(--white); }
+.tile .lab { font-size: 13px; color: var(--muted); }
+.tile .big { font-family: var(--display); font-size: 38px; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.tile .note { font-size: 12px; color: var(--muted); }
+
+.band { background: var(--blue); color: var(--white); padding: 22px 0; margin-top: 48px; text-align: center; }
+.band h2 { font-size: clamp(32px, 4.5vw, 46px); }
+section { padding: 28px 0 8px; }
+section > .wrap > h2.plain { font-size: 36px; margin: 16px 0 6px; }
+.lede { color: var(--ink-2); max-width: 48em; margin-bottom: 18px; }
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); gap: 18px; }
+.card { border: 1px solid var(--line); padding: 20px; background: var(--white); min-width: 0; }
+.card + .card, .grid2 + .card, .card + .grid2, .grid2 + .grid2 { margin-top: 18px; }
+.grid2 > .card { margin-top: 0 !important; }
+.cnote { font-size: 13px; color: var(--muted); margin-bottom: 14px; }
+
+.glossary { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin-top: 26px; }
+.glossary div { background: var(--blue-050); padding: 14px 16px; font-size: 14px; }
+.glossary b { display: block; font-family: var(--display); font-weight: 400; font-size: 22px; letter-spacing: .03em; color: var(--blue-900); }
+
+.legend { display: flex; flex-wrap: wrap; gap: 16px; font-size: 13px; color: var(--muted); margin-bottom: 10px; }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.sw { width: 11px; height: 11px; display: inline-block; }
+svg text { font-family: var(--body); }
+
+.tw { overflow: auto; max-width: 100%; }
+.tw.tall { max-height: 34rem; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; font-variant-numeric: tabular-nums; }
+th { text-align: left; font-weight: 700; color: var(--ink-2); border-bottom: 2px solid var(--ink); padding: 6px 8px; white-space: nowrap; position: sticky; top: 0; background: var(--white); }
+td { padding: 6px 8px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+td.wrap { white-space: normal; min-width: 15rem; }
+.n { text-align: right; }
+.good { color: var(--good); font-weight: 600; }
+.bad { color: var(--bad); font-weight: 600; }
+.thin { color: var(--muted); font-style: italic; }
+.pill { display: inline-block; font-size: 12px; font-weight: 700; padding: 1px 9px; border-radius: 999px; }
+.pill.Present { background: var(--blue-050); color: var(--blue-900); }
+.pill.Thin { background: #F3EBD7; color: var(--warn); }
+.pill.Missing { background: #F2DEDA; color: var(--bad); }
+.hot { background: #F2DEDA; }
+td a { color: var(--blue-900); }
+
+.players { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
+.player { border: 1px solid var(--line); padding: 16px; }
+.player .pname { font-family: var(--display); font-size: 26px; }
+.player .pfig { font-size: 13px; color: var(--muted); margin-top: 6px; }
+
+.verdict { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr)); gap: 18px; }
+.verdict .card h2 { font-size: 30px; margin-bottom: 12px; }
+.verdict .card.work { border-top: 5px solid var(--good); }
+.verdict .card.nowork { border-top: 5px solid var(--bad); }
+.verdict .card.next { border-top: 5px solid var(--blue); }
+.verdict ul, .verdict ol { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 10px; font-size: 15px; }
+.hyp { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin-top: 18px; }
+.hyp div { border-left: 4px solid var(--blue); padding: 6px 14px; background: var(--wash); font-size: 14px; }
+.hyp b { display: block; font-size: 16px; }
+.assume { font-size: 13px; color: var(--muted); margin-top: 18px; }
+.assume li { margin: 2px 0; }
+
+.cta { background: var(--blue-900); color: var(--white); margin-top: 56px; padding: 52px 0 56px; }
+.cta h2 { font-size: clamp(40px, 6vw, 60px); }
+.cta p { color: var(--white); max-width: 44em; margin-top: 12px; }
+.cant { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; margin: 26px 0 30px; }
+.cant div { border-top: 2px solid var(--blue-100); padding-top: 10px; font-size: 15px; }
+.cant b { display: block; font-family: var(--display); font-weight: 400; font-size: 24px; letter-spacing: .03em; }
+.btn { display: inline-block; font-family: var(--display); font-size: 26px; letter-spacing: .05em; background: var(--white); color: var(--ink); text-decoration: none; padding: 12px 30px; }
+.btn:hover, .btn:focus-visible { background: var(--blue-050); outline: 3px solid var(--white); outline-offset: 3px; }
+.cta .small { font-size: 14px; color: var(--blue-050); margin-top: 14px; }
+footer { background: var(--ink); color: var(--white); padding: 22px 0; font-size: 14px; }
+footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 26px; align-items: center; }
+footer a { color: var(--white); }
+.empty { color: var(--muted); font-size: 14px; padding: 12px 0; }
+.hidden { display: none !important; }
+@media print { .band, .cta { -webkit-print-color-adjust: exact; print-color-adjust: exact; } .tw.tall { max-height: none; } }
+</style>
+</head>
+<body>
+
+<header class="hero"><div class="wrap">
+  <div class="brand"><div class="brand-mark" aria-hidden="true"></div><div class="brand-name">SODT DIGITAL</div></div>
+  <div class="eyebrow">Creative Concept Scorecard</div>
+  <h1 id="biz"></h1>
+  <div class="who" id="who"></div>
+  <p class="headline" id="headline"></p>
+  <p class="takeaway" id="takeaway"></p>
+  <div class="tiles" id="tiles"></div>
+  <div class="glossary">
+    <div><b>Creative by Concepts</b>Build the account around a mix of ad types. More ads of the same type don't reach new buyers; the right mix does.</div>
+    <div><b>Position Players</b>The four ad types in that mix: Customer Reviews, UGC (real people on camera), Product Shots and Informing (demo, experience, education).</div>
+    <div><b>4Pi</b>Read CPM, then frequency, then spend, then cost per result, in that order, so the real problem shows up instead of the budget taking the blame.</div>
+  </div>
+</div></header>
+
+<div class="band"><div class="wrap"><h2>Creative by concept</h2></div></div>
+<section id="concepts"><div class="wrap">
+  <p class="lede">Every ad tagged with the Position Player that carries it. Ads that combine players are shown as blends in their own rows, so you can see whether the combination beats its parts.</p>
+  <div class="players" id="players"></div>
+  <div class="grid2" style="margin-top:18px">
+    <div class="card">
+      <h3>Budget vs. results</h3>
+      <p class="cnote">Share of spend against share of <span class="rl"></span>. A concept pulling its weight earns at least the share it spends.</p>
+      <div class="legend"><span><i class="sw" style="background:#CCCCCC"></i>Share of spend</span><span><i class="sw" style="background:#668EA3"></i>Share of <span class="rl"></span></span></div>
+      <div id="chart-share"></div>
+    </div>
+    <div class="card">
+      <h3>Cost per result by concept</h3>
+      <p class="cnote">Dashed line = account average. Blue beats it; grey costs more. Faded bars have too few results to call.</p>
+      <div id="chart-concept-cpr"></div>
+    </div>
+  </div>
+  <div class="card">
+    <h3>4Pi by concept</h3>
+    <p class="cnote">CPM, spend and cost per result, plus CTR and landing-page conversion as the diagnostics behind cost per result. Frequency is read by day further down: reach doesn't add up across ads, so a frequency per concept would be a made-up average.</p>
+    <div class="tw" id="t-concept"></div>
+  </div>
+  <div class="grid2">
+    <div class="card">
+      <h3>Existing posts vs. built ads</h3>
+      <p class="cnote">Organic Facebook and Instagram posts run as ads, against ads built in Ads Manager.</p>
+      <div class="tw" id="t-sub"></div>
+    </div>
+    <div class="card">
+      <h3>Copy angle</h3>
+      <p class="cnote">What the primary text leads with. "mixed" = flexible ads carrying several texts.</p>
+      <div class="tw" id="t-copy"></div>
+    </div>
+  </div>
+</div></section>
+
+<div class="band"><div class="wrap"><h2>Format</h2></div></div>
+<section id="formats"><div class="wrap">
+  <p class="lede">The same 4Pi read by format. Carousels are kept apart from single images, and Instant Experience apart from both, because they behave differently.</p>
+  <div class="grid2">
+    <div class="card">
+      <h3>Cost per result by format</h3>
+      <p class="cnote">Dashed line = account average.</p>
+      <div id="chart-format-cpr"></div>
+    </div>
+    <div class="card" id="h2h-card">
+      <h3>Same market, different format</h3>
+      <p class="cnote">Only markets that ran two or more formats, so the market is held constant. Dashed line = account average.</p>
+      <div class="legend" id="h2h-legend"></div>
+      <div id="chart-h2h"></div>
+    </div>
+  </div>
+  <div class="card">
+    <h3>4Pi by format</h3>
+    <p class="cnote">CTR = link clicks ÷ impressions. Landing-page conversion = <span class="rl"></span> ÷ landing page views.</p>
+    <div class="tw" id="t-format"></div>
+  </div>
+  <div class="grid2">
+    <div class="card">
+      <h3>Concept × format</h3>
+      <p class="cnote">Where each concept ran and what it returned. Sorted by spend. "Results" in every table = <span class="rl"></span>.</p>
+      <div class="tw tall" id="t-cf"></div>
+    </div>
+    <div class="card" id="tier-card">
+      <h3>Format by campaign tier</h3>
+      <p class="cnote">How each format does in wide campaigns vs. local ones.</p>
+      <div class="tw" id="t-tier"></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="frequency"><div class="wrap">
+  <h2 class="plain">Frequency, read day by day</h2>
+  <p class="lede">How many times the same person saw the ads on a single day, exactly as Meta reports it. When the account's figure is well above its ad sets, campaigns are reaching the same people on the same day.</p>
+  <div class="card">
+    <h3>Daily frequency by ad set</h3>
+    <p class="cnote">Shaded cells are 2.0 or higher for that one day. The account row sits on top.</p>
+    <div class="tw tall" id="t-freq"></div>
+  </div>
+</div></section>
+
+<div class="band"><div class="wrap"><h2>What's working, what's not</h2></div></div>
+<section id="verdict"><div class="wrap">
+  <div class="verdict">
+    <div class="card work"><h2>Working</h2><ul id="v-work"></ul></div>
+    <div class="card nowork"><h2>Not working</h2><ul id="v-nowork"></ul></div>
+    <div class="card next"><h2>Next round</h2><ol id="v-next"></ol></div>
+  </div>
+  <div class="hyp" id="hyp"></div>
+  <div class="card">
+    <h3>Every ad that spent</h3>
+    <p class="cnote">Sorted by spend. Cost per result in green beats the account average; italic rows have too few results to call. The top 3 ads carry <span class="num" id="top3"></span> of spend.</p>
+    <input id="ad-search" type="search" placeholder="Filter ads…" aria-label="Filter ads" style="font:inherit;font-size:14px;padding:6px 10px;border:1px solid #CCCCCC;width:min(100%,20rem);margin-bottom:10px">
+    <div class="tw tall" id="t-ads"></div>
+  </div>
+  <div class="card" id="other-card">
+    <h3>Not counted above</h3>
+    <p class="cnote">Campaigns aiming at something other than <span class="rl"></span>, kept out so they don't blur the cost per result.</p>
+    <div class="tw" id="t-other"></div>
+  </div>
+  <ul class="assume" id="assume"></ul>
+</div></section>
+
+<section class="cta" id="next-step"><div class="wrap">
+  <h2>What this scorecard can't see</h2>
+  <p>This scorecard reads your creative. Three things decide whether more of the right creative turns into more profit, and none of them show up in an ad-level export.</p>
+  <div class="cant">
+    <div><b>Profit per sale</b>Cost per result says what a customer costs. Whether that customer makes money depends on gross profit per sale and order value, the numbers that decide if spending more is safe.</div>
+    <div><b>Where the budget goes</b>How spend splits between finding new customers, testing, promotions and re-engaging past visitors, and whether those campaigns overlap.</div>
+    <div><b>Tracking you can trust</b>Whether every result is counted once, with the right value, so the platform optimizes toward real sales and not noise.</div>
+  </div>
+  <p>A consultation with SODT Digital starts from this scorecard and goes through those three with you, so the next round of creative goes to work inside an account that can scale it.</p>
+  <p style="margin-top:26px"><a class="btn" id="cta-btn" href="__BOOKING_URL__" target="_blank" rel="noopener">Book a consultation</a></p>
+  <p class="small">60 minutes. Bring this scorecard.</p>
+</div></section>
+
+<footer><div class="wrap">
+  <span class="brand-name" style="font-size:20px">SODT DIGITAL</span>
+  <a href="https://sodtdigital.com" target="_blank" rel="noopener">sodtdigital.com</a>
+  <a href="mailto:info@sodtdigital.com">info@sodtdigital.com</a>
+  <a href="tel:+18056640111">1 (805) 664-0111</a>
+  <span style="opacity:.7" id="gen"></span>
+</div></footer>
+
+<script type="application/json" id="sc-data">__DATA__</script>
+<script type="application/json" id="sc-narrative">__NARRATIVE__</script>
+<script>
+(function () {
+  const D = JSON.parse(document.getElementById('sc-data').textContent);
+  const N = JSON.parse(document.getElementById('sc-narrative').textContent);
+  const M = D.meta, T = D.totals;
+  const BLUE = '#668EA3', GREY = '#CCCCCC', REF = '#333333';
+  const FMT_COLORS = ['#668EA3', '#231F20', '#A4BBC8', '#999999', '#3D5562', '#C9A227', '#85A4B5'];
+
+  let cur;
+  try { cur = new Intl.NumberFormat('en-US', { style: 'currency', currency: M.currency || 'USD' }); }
+  catch (e) { cur = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' }); }
+  const cur0 = new Intl.NumberFormat('en-US', { style: 'currency', currency: (cur.resolvedOptions().currency), maximumFractionDigits: 0, minimumFractionDigits: 0 });
+  const nf = new Intl.NumberFormat('en-US');
+  const bad = (v) => v === null || v === undefined || v === '' || (typeof v === 'number' && !isFinite(v));
+  const F = {
+    usd: (v) => bad(v) ? '—' : cur.format(v),
+    usd0: (v) => bad(v) ? '—' : cur0.format(v),
+    int: (v) => bad(v) ? '—' : nf.format(Math.round(v * 100) / 100),
+    pct: (v) => bad(v) ? '—' : (v * 100).toFixed(1) + '%',
+    pct2: (v) => bad(v) ? '—' : (v * 100).toFixed(2) + '%',
+    spct: (v) => bad(v) ? '—' : (v >= 0 ? '+' : '') + Math.round(v * 100) + '%',
+    dec: (v) => bad(v) ? '—' : Number(v).toFixed(2),
+    x: (v) => bad(v) ? '—' : Number(v).toFixed(2) + 'x',
+    txt: (v) => bad(v) ? '' : String(v),
+  };
+  const el = (tag, attrs, text) => { const e = document.createElement(tag); if (attrs) for (const k in attrs) e.setAttribute(k, attrs[k]); if (text !== undefined) e.textContent = text; return e; };
+  const $ = (id) => document.getElementById(id);
+  const hide = (id) => { const e = $(id); if (e) e.classList.add('hidden'); };
+  const RL = (M.result_label || 'results').toLowerCase();
+  document.querySelectorAll('.rl').forEach((s) => { s.textContent = RL; });
+
+  // ---- header
+  $('biz').textContent = M.business;
+  const d0 = new Date(M.start + 'T00:00:00'), d1 = new Date(M.end + 'T00:00:00');
+  const df = (d) => d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+  $('who').textContent = 'Meta ads · ' + df(d0) + ' – ' + df(d1) + ' · measured on ' + RL;
+  $('headline').textContent = N.headline || '';
+  $('takeaway').textContent = N.takeaway || '';
+  document.title = 'Creative Concept Scorecard · ' + M.business;
+  $('gen').textContent = 'Creative Concept Scorecard by SODT Digital';
+
+  const tiles = [
+    ['Spend', F.usd0(T.spend), 'Campaigns aimed at ' + RL],
+    [M.result_label, F.int(T.results), 'Primary result'],
+    ['Cost per result', F.usd(T.cpr), 'Spend ÷ ' + RL],
+    ['CPM', F.usd(T.cpm), 'Cost per 1,000 impressions'],
+  ];
+  if (M.has_value && T.roas != null) tiles.push(['ROAS', F.x(T.roas), 'Reported value ÷ spend']);
+  if (D.frequency && D.frequency.account_latest != null) tiles.push(['Daily frequency', F.dec(D.frequency.account_latest), 'Whole account, ' + D.frequency.latest_date + ' (one day)']);
+  tiles.push(['Ads that spent', F.int(M.primary_ads), 'In the period']);
+  tiles.forEach(([l, v, n]) => { const t = el('div', { class: 'tile' }); t.append(el('div', { class: 'lab' }, l), el('div', { class: 'big' }, v), el('div', { class: 'note' }, n)); $('tiles').append(t); });
+
+  // ---- tables
+  const COLS = {
+    key: ['', 'txt'], ads: ['Ads', 'int'], spend: ['Spend', 'usd0'], spend_share: ['% spend', 'pct'],
+    results: ['Results', 'int'], result_share: ['% results', 'pct'], cpr: ['Cost / result', 'usd'],
+    cpr_vs_avg: ['vs avg', 'spct'], cpm: ['CPM', 'usd'], ctr: ['CTR', 'pct2'], lp_cvr: ['LP conv.', 'pct'],
+    roas: ['ROAS', 'x'], avg_value: ['Avg value', 'usd'],
+  };
+  function compactCols() { return ['key', 'spend', 'spend_share', 'results', 'cpr', 'cpr_vs_avg', 'cpm']; }
+  function baseCols(extra) {
+    let c = ['key', 'ads', 'spend', 'spend_share', 'results', 'result_share', 'cpr', 'cpr_vs_avg', 'cpm'];
+    if (M.has_clicks) c.push('ctr');
+    if (M.has_lpv) c.push('lp_cvr');
+    if (M.has_value) c.push('roas');
+    return extra ? c.concat(extra) : c;
+  }
+  function table(host, rows, cols, firstLabel, opts) {
+    opts = opts || {};
+    const h = $(host); h.replaceChildren();
+    if (!rows || !rows.length) { h.append(el('div', { class: 'empty' }, 'Nothing to show.')); return; }
+    const t = el('table'), th = el('thead'), tr = el('tr');
+    cols.forEach((c) => { const def = COLS[c] || [c, 'txt']; const x = el('th', def[1] !== 'txt' ? { class: 'n' } : null, c === 'key' ? firstLabel : def[0]); tr.append(x); });
+    th.append(tr); t.append(th);
+    const tb = el('tbody');
+    rows.forEach((r) => {
+      const row = el('tr', r.thin ? { class: 'thin', title: 'Fewer than ' + M.min_results + ' ' + RL + ': too few to call' } : null);
+      cols.forEach((c) => {
+        const def = COLS[c] || [c, 'txt'];
+        const td = el('td', def[1] !== 'txt' ? { class: 'n' } : null);
+        if (c === 'key' && opts.keyFmt) td.textContent = opts.keyFmt(r); else td.textContent = F[def[1]](r[c]);
+        if (c === 'cpr_vs_avg' && r[c] != null && !r.thin) td.classList.add(r[c] <= 0 ? 'good' : 'bad');
+        row.append(td);
+      });
+      tb.append(row);
+    });
+    t.append(tb); h.append(t);
+  }
+  const R = D.rollups;
+  const keyName = (r) => r.key.replace(/^Blend: /, 'Blend · ');
+  table('t-concept', R.concept, baseCols(), 'Concept', { keyFmt: keyName });
+  table('t-sub', R.sub_category, compactCols(), 'Type');
+  table('t-copy', R.copy_angle, compactCols(), 'Copy angle');
+  table('t-format', R.format, baseCols(), 'Format');
+  table('t-cf', R.concept_format, ['key', 'spend', 'results', 'cpr', 'cpr_vs_avg'], 'Concept · format', { keyFmt: keyName });
+  if (R.tier_format) table('t-tier', R.tier_format, ['key', 'spend', 'results', 'cpr', 'cpr_vs_avg', 'cpm'], 'Tier · format'); else hide('tier-card');
+
+  // ---- players
+  D.coverage.forEach((c) => {
+    const p = el('div', { class: 'player' });
+    p.append(el('div', { class: 'pname' }, c.player), el('span', { class: 'pill ' + c.status }, c.status));
+    p.append(el('div', { class: 'pfig' }, c.ads ? (F.int(c.ads) + ' ads · ' + F.pct(c.spend_share) + ' of spend (blends counted in each player) · ' + F.usd(c.cpr) + ' per result') : 'No ads of this type ran'));
+    $('players').append(p);
+  });
+
+  // ---- bars (SVG, labels above bars so they read on narrow screens)
+  const NS = 'http://www.w3.org/2000/svg';
+  const sv = (tag, a) => { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); return e; };
+  function hbars(host, items, o) {
+    const h = $(host); h.replaceChildren();
+    if (!items.length) { h.append(el('div', { class: 'empty' }, 'Nothing to show.')); return; }
+    const W = Math.max(h.clientWidth || 420, 260), rowH = o.rowH || 40, top = o.ref != null ? 20 : 4;
+    const H = top + items.length * rowH + 4;
+    const svg = sv('svg', { viewBox: '0 0 ' + W + ' ' + H, width: '100%', role: 'img', style: 'display:block;overflow:visible' });
+    const max = Math.max(o.ref || 0, ...items.flatMap((d) => d.bars.map((b) => b.v || 0))) * 1.25 || 1;
+    const x = (v) => (v / max) * W;
+    items.forEach((d, i) => {
+      const g = sv('g', { transform: 'translate(0,' + (top + i * rowH) + ')' });
+      const lab = sv('text', { x: 0, y: 12, 'font-size': 13, fill: '#000' }); lab.textContent = d.label; g.append(lab);
+      const bh = d.bars.length > 1 ? 9 : 14;
+      d.bars.forEach((b, j) => {
+        const y = 17 + j * (bh + 2);
+        const r = sv('rect', { x: 0, y, height: bh, width: Math.max(1, x(b.v || 0)), fill: b.c, opacity: d.faded ? 0.45 : 1 });
+        const tt = sv('title', {}); tt.textContent = d.tip; r.append(tt); g.append(r);
+        const v = sv('text', { x: x(b.v || 0) + 6, y: y + bh - 1, 'font-size': 12, fill: '#666' }); v.textContent = b.t; g.append(v);
+      });
+      svg.append(g);
+    });
+    if (o.ref != null) {
+      svg.append(sv('line', { x1: x(o.ref), x2: x(o.ref), y1: top - 2, y2: H, stroke: REF, 'stroke-dasharray': '4 3' }));
+      const t = sv('text', { y: 12, 'font-size': 12, fill: '#333' }); t.textContent = o.refLabel; svg.append(t);
+      h.append(svg);
+      const lw = t.getComputedTextLength ? t.getComputedTextLength() : 80;
+      t.setAttribute('x', Math.min(Math.max(0, x(o.ref) - lw / 2), W - lw));
+      return;
+    }
+    h.append(svg);
+  }
+  function drawCharts() {
+    hbars('chart-share', R.concept.map((r) => ({
+      label: keyName(r), bars: [{ v: r.spend_share, c: GREY, t: F.pct(r.spend_share) }, { v: r.result_share, c: BLUE, t: F.pct(r.result_share) }],
+      tip: keyName(r) + ': ' + F.pct(r.spend_share) + ' of spend, ' + F.pct(r.result_share) + ' of ' + RL,
+    })), { rowH: 46 });
+    const cprBars = (rows) => rows.filter((r) => r.cpr != null).sort((a, b) => a.cpr - b.cpr).map((r) => ({
+      label: keyName(r) + (r.thin ? ' (thin)' : ''), faded: r.thin,
+      bars: [{ v: r.cpr, c: r.cpr <= T.cpr ? BLUE : GREY, t: F.usd(r.cpr) }],
+      tip: keyName(r) + ': ' + F.usd(r.cpr) + ' per result, ' + F.int(r.results) + ' ' + RL + ', ' + F.usd0(r.spend) + ' spend',
+    }));
+    hbars('chart-concept-cpr', cprBars(R.concept), { ref: T.cpr, refLabel: 'Avg ' + F.usd(T.cpr) });
+    hbars('chart-format-cpr', cprBars(R.format), { ref: T.cpr, refLabel: 'Avg ' + F.usd(T.cpr) });
+    drawH2H();
+  }
+
+  // ---- market head-to-head (dot plot)
+  const fmtList = R.format.map((r) => r.key);
+  const fcol = (f) => FMT_COLORS[fmtList.indexOf(f) % FMT_COLORS.length] || '#999';
+  function drawH2H() {
+    const host = $('chart-h2h');
+    if (!D.head_to_head || !D.head_to_head.length) { hide('h2h-card'); return; }
+    host.replaceChildren(); $('h2h-legend').replaceChildren();
+    const used = [...new Set(D.head_to_head.flatMap((m) => m.formats.map((f) => f.key)))];
+    used.forEach((f) => { const s = el('span'); const i = el('i', { class: 'sw', style: 'background:' + fcol(f) }); s.append(i, document.createTextNode(f)); $('h2h-legend').append(s); });
+    const W = Math.max(host.clientWidth || 420, 260), rowH = 34, ml = Math.min(160, W * 0.32), H = D.head_to_head.length * rowH + 26;
+    const all = D.head_to_head.flatMap((m) => m.formats.map((f) => f.cpr).filter((v) => v != null));
+    const max = Math.max(T.cpr, ...all) * 1.08;
+    const x = (v) => ml + (v / max) * (W - ml - 10);
+    const svg = sv('svg', { viewBox: '0 0 ' + W + ' ' + H, width: '100%', style: 'display:block;overflow:visible' });
+    svg.append(sv('line', { x1: x(T.cpr), x2: x(T.cpr), y1: 0, y2: H - 22, stroke: REF, 'stroke-dasharray': '4 3' }));
+    D.head_to_head.forEach((m, i) => {
+      const y = i * rowH + rowH / 2;
+      svg.append(sv('line', { x1: ml, x2: W - 10, y1: y, y2: y, stroke: '#EEE' }));
+      const t = sv('text', { x: 0, y: y + 4, 'font-size': 13 }); t.textContent = m.market; svg.append(t);
+      const v = m.formats.map((f) => f.cpr).filter((c) => c != null);
+      if (v.length > 1) svg.append(sv('line', { x1: x(Math.min(...v)), x2: x(Math.max(...v)), y1: y, y2: y, stroke: GREY, 'stroke-width': 3 }));
+      m.formats.forEach((f) => {
+        if (f.cpr == null) return;
+        const c = sv('circle', { cx: x(f.cpr), cy: y, r: 6, fill: fcol(f.key), stroke: '#fff', 'stroke-width': 2, opacity: f.thin ? 0.45 : 1 });
+        const tt = sv('title', {}); tt.textContent = m.market + ' · ' + f.key + ': ' + F.usd(f.cpr) + ' per result, ' + F.int(f.results) + ' ' + RL + (f.thin ? ' (thin)' : ''); c.append(tt);
+        svg.append(c);
+      });
+    });
+    [0, max / 2, max].forEach((v) => { const t = sv('text', { x: x(v), y: H - 4, 'font-size': 11, fill: '#666', 'text-anchor': 'middle' }); t.textContent = F.usd0(v); svg.append(t); });
+    host.append(svg);
+  }
+  drawCharts();
+  let rt; window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(drawCharts, 150); });
+
+  // ---- frequency grid
+  if (D.frequency && D.frequency.dates && D.frequency.dates.length) {
+    const fq = D.frequency, h = $('t-freq'); h.replaceChildren();
+    const t = el('table'), th = el('thead'), tr = el('tr');
+    tr.append(el('th', null, 'Ad set'), el('th', { class: 'n' }, '7-day spend'));
+    fq.dates.forEach((d) => tr.append(el('th', { class: 'n' }, d.slice(5))));
+    th.append(tr); t.append(th);
+    const tb = el('tbody');
+    const cell = (v) => { const td = el('td', { class: 'n' }, F.dec(v)); if (v != null && v >= 2) td.classList.add('hot'); return td; };
+    const acc = el('tr'); acc.append(el('td', { style: 'font-weight:700' }, 'Whole account'), el('td', { class: 'n' }, ''));
+    fq.dates.forEach((d) => { const a = fq.account.find((x) => x.date === d); acc.append(cell(a ? a.frequency : null)); });
+    tb.append(acc);
+    fq.adsets.forEach((a) => { const r = el('tr'); r.append(el('td', { class: 'wrap' }, a.name), el('td', { class: 'n' }, F.usd0(a.spend_7d))); fq.dates.forEach((d) => r.append(cell(a.days[d]))); tb.append(r); });
+    t.append(tb); h.append(t);
+  } else hide('frequency');
+
+  // ---- ads table
+  $('top3').textContent = F.pct(D.findings.top3_spend_share);
+  function drawAds(q) {
+    q = (q || '').toLowerCase();
+    const rows = D.ads.filter((a) => !q || [a.ad_name, a.concept, a.format, a.copy_angle, a.market].join(' ').toLowerCase().includes(q));
+    const h = $('t-ads'); h.replaceChildren();
+    const t = el('table'), th = el('thead'), tr = el('tr');
+    const cols = [['Ad', 'txt'], ['Concept', 'txt'], ['Format', 'txt'], ['Copy', 'txt'], ['Type', 'txt']].concat(M.has_market ? [['Market', 'txt']] : [])
+      .concat([['Spend', 'usd0'], ['Results', 'int'], ['Cost / result', 'usd'], ['CPM', 'usd']]).concat(M.has_clicks ? [['CTR', 'pct2']] : []).concat(M.has_lpv ? [['LP conv.', 'pct']] : []);
+    cols.forEach(([l, f]) => tr.append(el('th', f !== 'txt' ? { class: 'n' } : null, l)));
+    th.append(tr); t.append(th);
+    const tb = el('tbody');
+    rows.forEach((a) => {
+      const r = el('tr', a.thin ? { class: 'thin' } : null);
+      const nm = el('td', { class: 'wrap' });
+      if (a.link && /^https?:\/\//.test(a.link)) { const l = el('a', { href: a.link, target: '_blank', rel: 'noopener' }, a.ad_name); nm.append(l); } else nm.textContent = a.ad_name;
+      r.append(nm, el('td', null, keyName({ key: a.concept })), el('td', null, a.format), el('td', null, a.copy_angle), el('td', null, a.sub_category));
+      if (M.has_market) r.append(el('td', null, a.market));
+      r.append(el('td', { class: 'n' }, F.usd0(a.spend)), el('td', { class: 'n' }, F.int(a.results)));
+      const c = el('td', { class: 'n' }, F.usd(a.cpr)); if (a.cpr != null && !a.thin) c.classList.add(a.cpr <= T.cpr ? 'good' : 'bad'); r.append(c);
+      r.append(el('td', { class: 'n' }, F.usd(a.cpm)));
+      if (M.has_clicks) r.append(el('td', { class: 'n' }, F.pct2(a.ctr)));
+      if (M.has_lpv) r.append(el('td', { class: 'n' }, F.pct(a.lp_cvr)));
+      tb.append(r);
+    });
+    t.append(tb); h.append(t);
+  }
+  drawAds('');
+  $('ad-search').addEventListener('input', (e) => drawAds(e.target.value));
+
+  if (D.other_lanes && D.other_lanes.length) table('t-other', D.other_lanes.map((r) => Object.assign({}, r, { thin: false })), ['key', 'ads', 'spend', 'cpm'], 'Campaign'); else hide('other-card');
+
+  // ---- narrative lists
+  function items(host, list) {
+    const h = $(host);
+    (list || []).forEach((it) => { const li = el('li'); const b = el('strong', null, it.title + ' '); li.append(b, document.createTextNode(it.detail || '')); h.append(li); });
+    if (!list || !list.length) h.append(el('li', { class: 'empty' }, 'Nothing stands out here.'));
+  }
+  items('v-work', N.working); items('v-nowork', N.not_working); items('v-next', N.next_round);
+  (N.hypotheses || []).forEach((hy) => { const d = el('div'); d.append(el('b', null, hy.name), document.createTextNode(hy.angle + (hy.gap ? ' · Fills: ' + hy.gap : ''))); $('hyp').append(d); });
+  if (N.assumptions && N.assumptions.length) { $('assume').append(el('li', { style: 'list-style:none;margin-left:-20px;font-weight:700' }, 'Assumptions')); N.assumptions.forEach((a) => $('assume').append(el('li', null, a))); }
+})();
+</script>
+</body>
+</html>
