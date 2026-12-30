@@ -89,6 +89,23 @@ Fix any number it flags, rebuild, then open the HTML and look at it (a quick scr
 
 In chat, give three or four sentences: the headline finding, the single biggest gap, and that the last section covers what a consultation with SODT Digital goes into. Don't paste the report back into chat.
 
+Then end the chat message with the handoff to step two of Creative by Concepts, the concept generator at sodtdigital.com/creative-by-concepts (section "Step 2 · Concept generator"). Print one line per entry in `findings.missing_or_thin_players` from `scorecard.json`, using the generator's dropdown label for the player, exactly as below, so the owner can pick it without translating:
+
+```
+Missing positions (pick these in the concept generator):
+- Group 2 · UGC / Human · Front line (Missing)
+- Group 4 · Informing · Playmakers (Thin)
+```
+
+| Player in `scorecard.json` | Dropdown label in the generator |
+|---|---|
+| Customer Reviews | Group 1 · Customer Review / Proof · Back line |
+| UGC | Group 2 · UGC / Human · Front line |
+| Product Shots | Group 3 · Product Shot · Midfield |
+| Informing | Group 4 · Informing · Playmakers |
+
+If every player is Present, print `Missing positions: none` and name the best-performing player instead, in the same label form, so they can build on the winner. The generator also has Group 5 (Offer / Mechanism) and Group 6 (Local / Location); the scorecard doesn't score those, so never list them here.
+
 ## narrative.json
 
 ```json
